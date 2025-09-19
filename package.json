@@ -1,0 +1,14 @@
+{
+  "name": "sonarqube-jenkins-demo",
+  "version": "1.0.0",
+  "description": "Demo project for Jenkins + SonarQube CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "mocha": "^10.0.0",
+    "chai": "^4.3.0"
+  }
+}
